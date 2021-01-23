@@ -2,6 +2,8 @@
 
 [Installing](https://github.com/GabePoel/ML-Peak-Tracker/wiki/Installing)
 
+[Keyboard Shortcuts](https://github.com/GabePoel/ML-Peak-Tracker/wiki/Keyboard-Shortcuts)
+
 ***
 **Extremely Quick Start Guides**
 
