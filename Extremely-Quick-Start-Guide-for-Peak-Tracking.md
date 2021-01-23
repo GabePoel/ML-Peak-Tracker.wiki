@@ -97,7 +97,7 @@ The parameters are included in the outputted selections. So, if you then fit ove
 | Any | "p" | Open parameter preview. |
 | Any | "q" | Quit color or live selection. |
 | Any | "r" | Pre-render the current selections or toggle quick render. |
-| Any | "s" | Save the color selection (also enables auto-sace). |
+| Any | "s" | Save the color selection (also enables auto-save). |
 | Any | "x" | Turn off enhancements. |
 | Any | "z" | Turn on the zoom tool. |
 | Any | "y" | Show a little debug info. |
