@@ -20,11 +20,11 @@ This is a 4 by n array with the parameters for a bunch of Lorentzians. Each row 
 
 Note that the definition of Lorentzians I am using is the following.
 
-![eq1](./images/equation_1.png)
+![eq1](https://raw.githubusercontent.com/GabePoel/ML-Peak-Tracker/master/images/equation_1.png)
 
 Where the individual terms are as below.
 
-![eq2](./images/equation_2.png)
+![eq2](https://raw.githubusercontent.com/GabePoel/ML-Peak-Tracker/master/images/equation_2.png)
 
 ### Useful Functions and Classes
 
@@ -176,19 +176,19 @@ live.get_all_params()
 
 The `Live_Instance` class keeps track of what the current parameters are as well as the data to work with. The code above shows what you need to do to use and extract parameters from it. To look at the x and y data while working with it, just run `live.import_all_data(x, y)` and then `live.activate()`. The live interface is shown below. Not that you should click the "Reset Axes" button if the home button isn't working. There's a slightly sketchy hack going on to make the interface reload properly that causes the home to reset every time new things are plotted.
 
-![](./images/live_1.png)
+![](https://raw.githubusercontent.com/GabePoel/ML-Peak-Tracker/master/images/live_1.png)
 
 The interface should be pretty intuitive. But, I'll go over it anyways. The higher curve is the actual data and the lower one is just the fit. I've called the fit the "projection" in the live interface. You can move it up or down by clicking "Raise Projection" and "Lower Projection." You can also look at the separate x and y components after running `live.import_all_data(x, y)`. Just click "Show/Hide Components." The x component is yellow and the y component is green. These can be moved up and down like the projection.
 
-![](./images/live_2.png)
+![](https://raw.githubusercontent.com/GabePoel/ML-Peak-Tracker/master/images/live_2.png)
 
 To remove Lorentzians just click the cleverly named "Remove Lorentzians" button. Then you can click and drag an area around the Lorentzians you want to get rid of. Press enter to remove them or escape to un-select an area.
 
-![](./images/live_3.png)
+![](https://github.com/GabePoel/ML-Peak-Tracker/blob/master/images/live_3.png)
 
 And to add Lorentzians just click "Add Lorentzians" and select an area to add. Unlike "Remove Lorentzians" only one Lorentzian is added at a time. This is because doing otherwise would be a world ending disaster.
 
-![](./images/live_4.png)
+![](https://raw.githubusercontent.com/GabePoel/ML-Peak-Tracker/master/images/live_4.png)
 
 #### A Complete Example
 
