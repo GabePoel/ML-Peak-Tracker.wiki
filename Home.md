@@ -1,1 +1,1 @@
-Welcome to the ML-Peak-Tracker wiki!
+Documentation can be found either here or in the code itself in accordance with the [numpy docstring guide](https://numpydoc.readthedocs.io/en/latest/format.html). Check the sidebar and feel free to raise an issue for any missing, but essential, guides.
