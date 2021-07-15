@@ -7,7 +7,7 @@
 | Any | "f" | Reload the canvas. |
 | Any | "h" | Reset the view to fit all temperatures and frequencies. |
 | Any | "i" | Activate "Inspire Me!" |
-| Any | "l" | Check temperature of chosen index. |
+| Any | "k" | Check temperature of chosen index. |
 | Any | "m" | Turn on the panning tool. |
 | Any | "o" | Enable trace smoothing. |
 | Any | "p" | Open parameter preview. |
